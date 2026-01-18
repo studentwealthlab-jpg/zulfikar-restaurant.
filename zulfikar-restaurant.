@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+
+  <!-- SEO -->
+  <title>Zulfikar Restaurant Nagpada | Mughlai & Chinese Food</title>
+  <meta name="description" content="Zulfikar Restaurant in Nagpada, Mumbai serving authentic Mughlai & Chinese food. Open till 12 AM. Call or WhatsApp to order." />
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      background-color: #1c1c1c;
+      color: #f5f5f5;
+      line-height: 1.6;
+    }
+
+    header {
+      background: linear-gradient(rgba(0,0,0,0.65), rgba(0,0,0,0.65)),
+      url("https://images.unsplash.com/photo-1600891964599-f61ba0e24092");
+      background-size: cover;
+      background-position: center;
+      padding: 90px 20px;
+      text-align: center;
+    }
+
+    header h1 {
+      font-size: 2.8rem;
+      margin-bottom: 10px;
+      color: #f5c16c;
+    }
+
+    header p {
+      font-size: 1.1rem;
+      margin-bottom: 25px;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 12px 22px;
+      margin: 5px;
+      background: #8b0000;
+      color: #fff;
+      text-decoration: none;
+      border-radius: 6px;
+      font-weight: bold;
+    }
+
+    .btn.gold {
+      background: #f5c16c;
+      color: #000;
+    }
+
+    section {
+      padding: 50px 20px;
+      max-width: 1100px;
+      margin: auto;
+    }
+
+    h2 {
+      text-align: center;
+      color: #f5c16c;
+      margin-bottom: 30px;
+    }
+
+    .menu-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 20px;
+    }
+
+    .menu-item {
+      background: #2b2b2b;
+      padding: 20px;
+      border-radius: 10px;
+      text-align: center;
+    }
+
+    .menu-item h3 {
+      color: #f5c16c;
+    }
+
+    .map {
+      width: 100%;
+      height: 350px;
+      border: none;
+      border-radius: 10px;
+    }
+
+    footer {
+      background: #000;
+      text-align: center;
+      padding: 15px;
+      font-size: 0.85rem;
+      color: #aaa;
+    }
+
+    /* Floating WhatsApp */
+    .whatsapp-float {
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      background: #25d366;
+      color: white;
+      padding: 14px 16px;
+      border-radius: 50%;
+      font-size: 22px;
+      text-decoration: none;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.4);
+      z-index: 999;
+    }
+
+    /* Mobile call bar */
+    .call-bar {
+      display: none;
+    }
+
+    @media (max-width: 600px) {
+      header h1 {
+        font-size: 2.2rem;
+      }
+
+      .call-bar {
+        display: block;
+        position: fixed;
+        bottom: 0;
+        width: 100%;
+        background: #8b0000;
+        text-align: center;
+        padding: 12px;
+        z-index: 998;
+      }
+
+      .call-bar a {
+        color: white;
+        text-decoration: none;
+        font-weight: bold;
+        font-size: 1.1rem;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <h1>Zulfikar Restaurant</h1>
+  <p>Authentic Mughlai & Chinese Flavours in Nagpada, Mumbai</p>
+  <a class="btn" href="tel:08383845257">Call Now</a>
+  <a class="btn gold" href="https://wa.me/918383845257?text=Hello%20Zulfikar%20Restaurant,%20I’d%20like%20to%20enquire%20about%20your%20menu%20and%20timings.">WhatsApp Order</a>
+</header>
+
+<section>
+  <h2>About Us</h2>
+  <p style="text-align:center;">
+    Zulfikar Restaurant is a casual eatery known for rich Mughlai dishes,
+    popular Chinese options, and comforting breakfast with tea.
+    Serving authentic flavours to Nagpada locals.
+  </p>
+  <p style="text-align:center;"><strong>⭐ 3.9 Rating</strong> (262 Reviews) · Open till 12 AM</p>
+</section>
+
+<section>
+  <h2>Menu Highlights</h2>
+  <div class="menu-grid">
+    <div class="menu-item">
+      <h3>Mughlai</h3>
+      <p>Biryani, Butter Chicken, Korma, Kebabs</p>
+    </div>
+    <div class="menu-item">
+      <h3>Chinese</h3>
+      <p>Fried Rice, Noodles, Manchurian</p>
+    </div>
+    <div class="menu-item">
+      <h3>Breakfast</h3>
+      <p>Anda Curry, Bread, Tea</p>
+    </div>
+    <div class="menu-item">
+      <h3>Beverages</h3>
+      <p>Tea & Soft Drinks</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2>Location</h2>
+  <iframe class="map"
+    src="https://www.google.com/maps?q=Zulfikar%20Restaurant%20Nagpada%20Mumbai&output=embed">
+  </iframe>
+</section>
+
+<section>
+  <h2>Contact</h2>
+  <p style="text-align:center;"><strong>📞 083838 45257</strong></p>
+  <p style="text-align:center;">
+    Corner of 46, Aga Khan Building 80, Dimtimkar Road, 3rd Peerkhan Street,
+    Opposite Mastan Talab Maidan, Nagpada, Mumbai 400008
+  </p>
+</section>
+
+<footer>
+  © 2026 Zulfikar Restaurant · Nagpada, Mumbai
+</footer>
+
+<a class="whatsapp-float"
+   href="https://wa.me/918383845257?text=Hello%20Zulfikar%20Restaurant,%20I%20want%20to%20place%20an%20order.">
+💬
+</a>
+
+<div class="call-bar">
+  <a href="tel:08383845257">📞 Call Zulfikar Restaurant</a>
+</div>
+
+</body>
+</html>
